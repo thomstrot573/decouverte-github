@@ -13,5 +13,7 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
 <<<<<<< HEAD
+dede paul
 =======
+dede toto
 >>>>>>> ba0db90ec84c14a248e03cb0effa3f9a419a3245
