@@ -14,10 +14,4 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
 <<<<<<< HEAD
 dede toto imanol
-=======
-<<<<<<< HEAD
-dede paul
-=======
-dede toto
->>>>>>> ba0db90ec84c14a248e03cb0effa3f9a419a3245
->>>>>>> 4b89538a9548df3f55ef02d0456bdf458c9f2b4f
+
